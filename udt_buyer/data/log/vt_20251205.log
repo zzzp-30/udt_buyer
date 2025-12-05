@@ -1,0 +1,418 @@
+2025-12-05 11:26:25.548 | INFO |  | 连接CTP接口
+2025-12-05 11:26:25.548 | INFO |  | 等待CTP接口登录
+2025-12-05 11:26:25.814 | INFO | CTP | 交易服务器连接成功
+2025-12-05 11:26:25.836 | INFO | CTP | 行情服务器连接成功
+2025-12-05 11:26:25.984 | INFO | CTP | 行情服务器登录成功
+2025-12-05 11:26:25.984 | INFO | CTP | 交易服务器授权验证成功
+2025-12-05 11:26:26.017 | INFO | CTP | 交易服务器登录成功
+2025-12-05 11:26:26.252 | INFO | CTP | 结算信息确认成功
+2025-12-05 11:26:26.694 | INFO |  | 等待CTP合约信息初始化
+2025-12-05 11:26:27.769 | INFO |  | 等待CTP合约信息初始化
+2025-12-05 11:26:28.834 | INFO |  | 等待CTP合约信息初始化
+2025-12-05 11:26:29.958 | INFO |  | 等待CTP合约信息初始化
+2025-12-05 11:26:30.855 | INFO | CTP | 合约信息查询成功
+2025-12-05 11:26:30.958 | INFO |  | 主引擎创建成功
+2025-12-05 11:26:30.959 | INFO |  | 订单信息(所有账号):
+2025-12-05 11:26:30.959 | INFO |  | vt_symbol=ao2601C2750.SHFE, vt_orderid=CTP.2_2068650035_953, ordersysid=      113466, direction=Direction.LONG, offset=Offset.CLOSE, status=Status.ALLTRADED @17.0
+2025-12-05 11:26:30.959 | INFO |  | vt_symbol=MA602C2200.CZCE, vt_orderid=CTP.2_2068650035_957, ordersysid=2025120500422125, direction=Direction.LONG, offset=Offset.CLOSE, status=Status.ALLTRADED @33.0
+2025-12-05 11:26:30.960 | INFO |  | vt_symbol=SR603MSC5500.CZCE, vt_orderid=CTP.3_-2038818187_9252, ordersysid=2025120500535274, direction=Direction.LONG, offset=Offset.CLOSE, status=Status.CANCELLED @6.0
+2025-12-05 11:26:30.960 | INFO |  | vt_symbol=ag2601P6600.SHFE, vt_orderid=CTP.3_-2038818187_9255, ordersysid=     1220520, direction=Direction.LONG, offset=Offset.CLOSE, status=Status.CANCELLED @1.0
+2025-12-05 11:26:30.960 | INFO |  | vt_symbol=i2601-C-820.DCE, vt_orderid=CTP.3_-2038818187_9271, ordersysid=   100712501, direction=Direction.LONG, offset=Offset.CLOSE, status=Status.CANCELLED @1.4
+2025-12-05 11:26:30.960 | INFO |  | vt_symbol=i2601-C-820.DCE, vt_orderid=CTP.3_-2038818187_9277, ordersysid=   100717766, direction=Direction.LONG, offset=Offset.CLOSE, status=Status.ALLTRADED @1.0
+2025-12-05 11:26:30.962 | INFO |  | vt_symbol=SA605C1720.CZCE, vt_orderid=CTP.3_-2038818187_9284, ordersysid=2025120500603804, direction=Direction.SHORT, offset=Offset.CLOSE, status=Status.NOTTRADED @6.5
+2025-12-05 11:26:30.962 | INFO |  | vt_symbol=SA605C1740.CZCE, vt_orderid=CTP.3_-2038818187_92131, ordersysid=2025120501844589, direction=Direction.LONG, offset=Offset.CLOSE, status=Status.NOTTRADED @5.5
+2025-12-05 11:26:30.962 | INFO |  | vt_symbol=SA605C1740.CZCE, vt_orderid=CTP.3_-2038818187_92134, ordersysid=2025120501848256, direction=Direction.LONG, offset=Offset.CLOSE, status=Status.NOTTRADED @5.0
+2025-12-05 11:26:30.963 | INFO |  | vt_symbol=SA605C1740.CZCE, vt_orderid=CTP.3_-2038818187_92137, ordersysid=2025120501850206, direction=Direction.LONG, offset=Offset.CLOSE, status=Status.NOTTRADED @4.5
+2025-12-05 11:26:30.963 | INFO |  | vt_symbol=SR603MSC5500.CZCE, vt_orderid=CTP.3_-2038818187_92143, ordersysid=2025120501855787, direction=Direction.LONG, offset=Offset.CLOSE, status=Status.ALLTRADED @7.0
+2025-12-05 11:26:30.963 | INFO |  | vt_symbol=SA605C1600.CZCE, vt_orderid=CTP.3_-2038818187_92159, ordersysid=2025120502465106, direction=Direction.SHORT, offset=Offset.CLOSE, status=Status.ALLTRADED @9.5
+2025-12-05 11:26:31.004 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.3_-2038818187_92191, ordersysid=    10407942, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.CANCELLED @180.0
+2025-12-05 11:26:31.005 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.3_-2038818187_92194, ordersysid=    10413757, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.CANCELLED @150.0
+2025-12-05 11:26:31.005 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.3_-2038818187_92197, ordersysid=    10429773, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.CANCELLED @130.0
+2025-12-05 11:26:31.005 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.3_-2038818187_92203, ordersysid=    10455745, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.ALLTRADED @126.0
+2025-12-05 11:26:31.006 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.3_-2038818187_92206, ordersysid=    10458666, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.CANCELLED @130.0
+2025-12-05 11:26:31.006 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.3_-2038818187_92230, ordersysid=    12246214, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.ALLTRADED @128.0
+2025-12-05 11:26:31.006 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.3_-2038818187_92233, ordersysid=    12258159, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.CANCELLED @130.0
+2025-12-05 11:26:31.006 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.3_-2038818187_92236, ordersysid=    12268948, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.ALLTRADED @126.0
+2025-12-05 11:26:31.007 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.3_-2038818187_92255, ordersysid=    15249206, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.CANCELLED @126.0
+2025-12-05 11:26:31.007 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.3_-2038818187_92261, ordersysid=    15297836, direction=Direction.LONG, offset=Offset.CLOSETODAY, status=Status.CANCELLED @30.0
+2025-12-05 11:26:31.007 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.3_-2038818187_92283, ordersysid=    17369921, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.ALLTRADED @126.0
+2025-12-05 11:26:31.008 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.3_-2038818187_92286, ordersysid=    17382247, direction=Direction.LONG, offset=Offset.CLOSETODAY, status=Status.CANCELLED @50.0
+2025-12-05 11:26:31.008 | INFO |  | vt_symbol=ag2601P6600.SHFE, vt_orderid=CTP.3_-2038818187_92301, ordersysid=    18752775, direction=Direction.LONG, offset=Offset.CLOSE, status=Status.ALLTRADED @1.5
+2025-12-05 11:26:31.009 | INFO |  | vt_symbol=ag2601P6600.SHFE, vt_orderid=CTP.3_-2038818187_92313, ordersysid=    19022199, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.CANCELLED @2.5
+2025-12-05 11:26:31.009 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.3_-2038818187_92344, ordersysid=    23451881, direction=Direction.LONG, offset=Offset.CLOSETODAY, status=Status.NOTTRADED @62.0
+2025-12-05 11:26:31.009 | INFO |  | vt_symbol=jd2601-C-3250.DCE, vt_orderid=CTP.2_604787231_952, ordersysid=   106617774, direction=Direction.LONG, offset=Offset.CLOSE, status=Status.CANCELLED @9.0
+2025-12-05 11:26:31.009 | INFO |  | vt_symbol=jd2601-C-3250.DCE, vt_orderid=CTP.2_604787231_954, ordersysid=   106645308, direction=Direction.LONG, offset=Offset.CLOSE, status=Status.ALLTRADED @12.5
+2025-12-05 11:26:31.009 | INFO |  | vt_symbol=lc2601-C-98000.GFEX, vt_orderid=CTP.2_776111416_7769, ordersysid=    60332876, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.CANCELLED @20.0
+2025-12-05 11:26:31.010 | INFO |  | vt_symbol=lc2601-C-97000.GFEX, vt_orderid=CTP.2_776111416_7781, ordersysid=    60348664, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.CANCELLED @20.0
+2025-12-05 11:26:31.010 | INFO |  | vt_symbol=lc2601-C-97000.GFEX, vt_orderid=CTP.2_776111416_7784, ordersysid=    60350248, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.CANCELLED @20.0
+2025-12-05 11:26:31.010 | INFO |  | vt_symbol=lc2601-C-97000.GFEX, vt_orderid=CTP.2_776111416_77117, ordersysid=    61013520, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.CANCELLED @20.0
+2025-12-05 11:26:31.010 | INFO |  | vt_symbol=lc2601-C-97000.GFEX, vt_orderid=CTP.2_776111416_77127, ordersysid=    61026286, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.CANCELLED @20.0
+2025-12-05 11:26:31.010 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.2_776111416_77130, ordersysid=    38023431, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.CANCELLED @148.0
+2025-12-05 11:26:31.011 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.2_776111416_77133, ordersysid=    38036013, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.ALLTRADED @140.0
+2025-12-05 11:26:31.011 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.2_776111416_77139, ordersysid=    38053402, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.CANCELLED @146.0
+2025-12-05 11:26:31.011 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.2_776111416_77142, ordersysid=    38062874, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.CANCELLED @144.0
+2025-12-05 11:26:31.012 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.2_776111416_77147, ordersysid=    38078250, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.CANCELLED @142.0
+2025-12-05 11:26:31.012 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.2_776111416_77153, ordersysid=    38094805, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.CANCELLED @140.0
+2025-12-05 11:26:31.012 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.2_776111416_77159, ordersysid=    38109266, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.ALLTRADED @138.0
+2025-12-05 11:26:31.012 | INFO |  | vt_symbol=sn2601P265000.SHFE, vt_orderid=CTP.2_604787231_975, ordersysid=    38518793, direction=Direction.LONG, offset=Offset.OPEN, status=Status.CANCELLED @48.0
+2025-12-05 11:26:31.013 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.2_776111416_77193, ordersysid=    38727716, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.CANCELLED @148.0
+2025-12-05 11:26:31.013 | INFO |  | vt_symbol=ag2602C16500.SHFE, vt_orderid=CTP.2_776111416_77231, ordersysid=    41155299, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.ALLTRADED @107.0
+2025-12-05 11:26:31.013 | INFO |  | vt_symbol=ag2602C16500.SHFE, vt_orderid=CTP.2_776111416_77244, ordersysid=    42260973, direction=Direction.LONG, offset=Offset.CLOSETODAY, status=Status.CANCELLED @100.0
+2025-12-05 11:26:31.013 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.2_776111416_77247, ordersysid=    42274573, direction=Direction.LONG, offset=Offset.CLOSETODAY, status=Status.NOTTRADED @80.0
+2025-12-05 11:26:31.013 | INFO |  | vt_symbol=ag2602C16500.SHFE, vt_orderid=CTP.2_776111416_77257, ordersysid=    43203336, direction=Direction.LONG, offset=Offset.CLOSETODAY, status=Status.ALLTRADED @105.0
+2025-12-05 11:26:31.014 | INFO |  | vt_symbol=ag2602C16500.SHFE, vt_orderid=CTP.2_776111416_77260, ordersysid=    43221889, direction=Direction.LONG, offset=Offset.CLOSETODAY, status=Status.NOTTRADED @104.0
+2025-12-05 11:26:31.014 | INFO |  | 成交信息(所有账号):
+2025-12-05 11:26:31.014 | INFO |  | vt_symbol=ao2601C2750.SHFE, vt_orderid=CTP.2_2068650035_953, direction=Direction.LONG, offset=Offset.CLOSEYESTERDAY @17.0
+2025-12-05 11:26:31.014 | INFO |  | vt_symbol=ao2601C2750.SHFE, vt_orderid=CTP.2_2068650035_953, direction=Direction.LONG, offset=Offset.CLOSEYESTERDAY @17.0
+2025-12-05 11:26:31.015 | INFO |  | vt_symbol=MA602C2200.CZCE, vt_orderid=CTP.2_2068650035_957, direction=Direction.LONG, offset=Offset.CLOSE @33.0
+2025-12-05 11:26:31.015 | INFO |  | vt_symbol=MA602C2200.CZCE, vt_orderid=CTP.2_2068650035_957, direction=Direction.LONG, offset=Offset.CLOSE @33.0
+2025-12-05 11:26:31.015 | INFO |  | vt_symbol=SA605C1600.CZCE, vt_orderid=CTP.3_-2038818187_92159, direction=Direction.SHORT, offset=Offset.CLOSE @9.5
+2025-12-05 11:26:31.016 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.3_-2038818187_92203, direction=Direction.SHORT, offset=Offset.OPEN @126.0
+2025-12-05 11:26:31.016 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.3_-2038818187_92236, direction=Direction.SHORT, offset=Offset.OPEN @126.0
+2025-12-05 11:26:31.016 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.3_-2038818187_92283, direction=Direction.SHORT, offset=Offset.OPEN @126.0
+2025-12-05 11:26:31.016 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.3_-2038818187_92230, direction=Direction.SHORT, offset=Offset.OPEN @128.0
+2025-12-05 11:26:31.017 | INFO |  | vt_symbol=jd2601-C-3250.DCE, vt_orderid=CTP.2_604787231_954, direction=Direction.LONG, offset=Offset.CLOSE @12.5
+2025-12-05 11:26:31.018 | INFO |  | vt_symbol=i2601-C-820.DCE, vt_orderid=CTP.3_-2038818187_9277, direction=Direction.LONG, offset=Offset.CLOSE @1.0
+2025-12-05 11:26:31.018 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.2_776111416_77133, direction=Direction.SHORT, offset=Offset.OPEN @140.0
+2025-12-05 11:26:31.018 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.2_776111416_77159, direction=Direction.SHORT, offset=Offset.OPEN @138.0
+2025-12-05 11:26:31.019 | INFO |  | vt_symbol=sn2601P265000.SHFE, vt_orderid=CTP.2_604787231_975, direction=Direction.LONG, offset=Offset.OPEN @48.0
+2025-12-05 11:26:31.019 | INFO |  | vt_symbol=sn2601P265000.SHFE, vt_orderid=CTP.2_604787231_975, direction=Direction.LONG, offset=Offset.OPEN @48.0
+2025-12-05 11:26:31.019 | INFO |  | vt_symbol=sn2601P265000.SHFE, vt_orderid=CTP.2_604787231_975, direction=Direction.LONG, offset=Offset.OPEN @48.0
+2025-12-05 11:26:31.019 | INFO |  | vt_symbol=sn2601P265000.SHFE, vt_orderid=CTP.2_604787231_975, direction=Direction.LONG, offset=Offset.OPEN @48.0
+2025-12-05 11:26:31.020 | INFO |  | vt_symbol=ag2602C16500.SHFE, vt_orderid=CTP.2_776111416_77231, direction=Direction.SHORT, offset=Offset.OPEN @107.0
+2025-12-05 11:26:31.020 | INFO |  | vt_symbol=ag2602C16500.SHFE, vt_orderid=CTP.2_776111416_77257, direction=Direction.LONG, offset=Offset.CLOSETODAY @105.0
+2025-12-05 11:26:31.020 | INFO |  | vt_symbol=SR603MSC5500.CZCE, vt_orderid=CTP.3_-2038818187_92143, direction=Direction.LONG, offset=Offset.CLOSE @7.0
+2025-12-05 11:26:31.020 | INFO |  | vt_symbol=ag2601P6600.SHFE, vt_orderid=CTP.3_-2038818187_92301, direction=Direction.LONG, offset=Offset.CLOSEYESTERDAY @1.5
+2025-12-05 11:26:31.026 | INFO |  | vt_symbol=ag2601P6600.SHFE, vt_orderid=CTP.3_-2038818187_92301, direction=Direction.LONG, offset=Offset.CLOSEYESTERDAY @1.5
+2025-12-05 11:26:31.026 | INFO |  | 持仓信息(所有账号):
+2025-12-05 11:26:31.026 | INFO |  | vt_symbol=MA602C2200.CZCE, volume=0, frozen=0, vt_positionid=CTP.MA602C2200.CZCE.空 @0
+2025-12-05 11:26:31.026 | INFO |  | vt_symbol=ag2602C16500.SHFE, volume=2, frozen=2, vt_positionid=CTP.ag2602C16500.SHFE.空 @107.0
+2025-12-05 11:26:31.026 | INFO |  | vt_symbol=sn2601P265000.SHFE, volume=7, frozen=0, vt_positionid=CTP.sn2601P265000.SHFE.多 @48.0
+2025-12-05 11:26:31.027 | INFO |  | vt_symbol=lc2601-C-97000.GFEX, volume=0, frozen=0, vt_positionid=CTP.lc2601-C-97000.GFEX.空 @0
+2025-12-05 11:26:31.027 | INFO |  | vt_symbol=lc2601-C-98000.GFEX, volume=0, frozen=0, vt_positionid=CTP.lc2601-C-98000.GFEX.空 @0
+2025-12-05 11:26:31.028 | INFO |  | vt_symbol=ag2601P6600.SHFE, volume=0, frozen=0, vt_positionid=CTP.ag2601P6600.SHFE.空 @0
+2025-12-05 11:26:31.028 | INFO |  | vt_symbol=sn2602P245000.SHFE, volume=6, frozen=6, vt_positionid=CTP.sn2602P245000.SHFE.空 @130.66666666666666
+2025-12-05 11:26:31.028 | INFO |  | vt_symbol=jd2601-C-3250.DCE, volume=0, frozen=0, vt_positionid=CTP.jd2601-C-3250.DCE.空 @0
+2025-12-05 11:26:31.028 | INFO |  | vt_symbol=i2601-C-820.DCE, volume=0, frozen=0, vt_positionid=CTP.i2601-C-820.DCE.空 @0
+2025-12-05 11:26:31.028 | INFO |  | vt_symbol=ao2601C2750.SHFE, volume=0, frozen=0, vt_positionid=CTP.ao2601C2750.SHFE.空 @0
+2025-12-05 11:26:31.028 | INFO |  | vt_symbol=SR603MSC5500.CZCE, volume=0, frozen=0, vt_positionid=CTP.SR603MSC5500.CZCE.空 @0
+2025-12-05 11:26:31.029 | INFO |  | vt_symbol=SA605C1740.CZCE, volume=235, frozen=235, vt_positionid=CTP.SA605C1740.CZCE.空 @6.0
+2025-12-05 11:26:31.029 | INFO |  | vt_symbol=SA605C1720.CZCE, volume=58, frozen=58, vt_positionid=CTP.SA605C1720.CZCE.多 @6.5
+2025-12-05 11:26:31.029 | INFO |  | vt_symbol=SA605C1680.CZCE, volume=31, frozen=0, vt_positionid=CTP.SA605C1680.CZCE.多 @7.0
+2025-12-05 11:26:31.029 | INFO |  | vt_symbol=SA605C1660.CZCE, volume=32, frozen=0, vt_positionid=CTP.SA605C1660.CZCE.多 @7.5
+2025-12-05 11:26:31.029 | INFO |  | vt_symbol=SA605C1640.CZCE, volume=10, frozen=0, vt_positionid=CTP.SA605C1640.CZCE.多 @8.0
+2025-12-05 11:26:31.029 | INFO |  | vt_symbol=SA605C1600.CZCE, volume=0, frozen=0, vt_positionid=CTP.SA605C1600.CZCE.多 @0
+2025-12-05 11:26:31.029 | INFO |  | vt_symbol=SA605C1580.CZCE, volume=20, frozen=0, vt_positionid=CTP.SA605C1580.CZCE.多 @9.0
+2025-12-05 11:26:31.030 | INFO |  | vt_symbol=SA605C1560.CZCE, volume=10, frozen=0, vt_positionid=CTP.SA605C1560.CZCE.多 @10.0
+2025-12-05 11:26:31.030 | INFO |  | 账户信息(所有):
+2025-12-05 11:26:31.030 | INFO |  | vt_accountid=CTP.89110038, balance=713354.7688388749, frozen=164.01740478000005, available=292778.85143409506
+2025-12-05 11:26:31.105 | INFO | SimpleStrategy | 尝试从 C:\vnpy\udt_buyer\udt_buyer\strategies 加载策略类
+2025-12-05 11:26:31.139 | INFO | SimpleStrategy | 组合策略引擎初始化成功
+2025-12-05 11:26:31.141 | INFO | SimpleStrategy | 已加载策略: ['BuyerStrategy']
+2025-12-05 11:26:31.147 | INFO | SimpleStrategy | CFFEX_Strategy 开始执行初始化
+2025-12-05 11:26:31.152 | INFO | SimpleStrategy | CFFEX_Strategy: 📊 品种匹配详情: [('ho', 178), ('io', 262), ('mo', 248)]
+2025-12-05 11:26:31.199 | INFO | SimpleStrategy | CFFEX_Strategy: DEBUG: 正在合并Excel参数... excel行数=59
+2025-12-05 11:26:31.608 | INFO | SimpleStrategy | CFFEX_Strategy: 获取历史数据失败(非致命): Traceback (most recent call last):
+  File "C:\vnpy\udt_buyer\.venv\Lib\site-packages\urllib3\connectionpool.py", line 773, in urlopen
+    self._prepare_proxy(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\vnpy\udt_buyer\.venv\Lib\site-packages\urllib3\connectionpool.py", line 1042, in _prepare_proxy
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "C:\vnpy\udt_buyer\.venv\Lib\site-packages\urllib3\connection.py", line 790, in connect
+    sock_and_verified = _ssl_wrap_socket_and_match_hostname(
+        sock=sock,
+    ...<14 lines>...
+        assert_fingerprint=self.assert_fingerprint,
+    )
+  File "C:\vnpy\udt_buyer\.venv\Lib\site-packages\urllib3\connection.py", line 969, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+        sock=sock,
+    ...<8 lines>...
+        tls_in_tls=tls_in_tls,
+    )
+  File "C:\vnpy\udt_buyer\.venv\Lib\site-packages\urllib3\util\ssl_.py", line 480, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+  File "C:\vnpy\udt_buyer\.venv\Lib\site-packages\urllib3\util\ssl_.py", line 524, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Roaming\uv\python\cpython-3.13.3-windows-x86_64-none\Lib\ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Administrator\AppData\Roaming\uv\python\cpython-3.13.3-windows-x86_64-none\Lib\ssl.py", line 1076, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Administrator\AppData\Roaming\uv\python\cpython-3.13.3-windows-x86_64-none\Lib\ssl.py", line 1372, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\vnpy\udt_buyer\.venv\Lib\site-packages\requests\adapters.py", line 644, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "C:\vnpy\udt_buyer\.venv\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "C:\vnpy\udt_buyer\.venv\Lib\site-packages\urllib3\util\retry.py", line 474, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\vnpy\udt_buyer\.venv\Lib\site-packages\urllib3\util\util.py", line 38, in reraise
+    raise value.with_traceback(tb)
+  File "C:\vnpy\udt_buyer\.venv\Lib\site-packages\urllib3\connectionpool.py", line 773, in urlopen
+    self._prepare_proxy(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\vnpy\udt_buyer\.venv\Lib\site-packages\urllib3\connectionpool.py", line 1042, in _prepare_proxy
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "C:\vnpy\udt_buyer\.venv\Lib\site-packages\urllib3\connection.py", line 790, in connect
+    sock_and_verified = _ssl_wrap_socket_and_match_hostname(
+        sock=sock,
+    ...<14 lines>...
+        assert_fingerprint=self.assert_fingerprint,
+    )
+  File "C:\vnpy\udt_buyer\.venv\Lib\site-packages\urllib3\connection.py", line 969, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+        sock=sock,
+    ...<8 lines>...
+        tls_in_tls=tls_in_tls,
+    )
+  File "C:\vnpy\udt_buyer\.venv\Lib\site-packages\urllib3\util\ssl_.py", line 480, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+  File "C:\vnpy\udt_buyer\.venv\Lib\site-packages\urllib3\util\ssl_.py", line 524, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Roaming\uv\python\cpython-3.13.3-windows-x86_64-none\Lib\ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Administrator\AppData\Roaming\uv\python\cpython-3.13.3-windows-x86_64-none\Lib\ssl.py", line 1076, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Administrator\AppData\Roaming\uv\python\cpython-3.13.3-windows-x86_64-none\Lib\ssl.py", line 1372, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+urllib3.exceptions.ProtocolError: ('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\vnpy\udt_buyer\udt_buyer\strategies\Combined.py", line 383, in add_historical_data
+    tool_trade_date_hist_sina_df = ak.tool_trade_date_hist_sina()
+  File "C:\vnpy\udt_buyer\.venv\Lib\site-packages\akshare\tool\trade_date_hist.py", line 27, in tool_trade_date_hist_sina
+    r = requests.get(url)
+  File "C:\vnpy\udt_buyer\.venv\Lib\site-packages\requests\api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "C:\vnpy\udt_buyer\.venv\Lib\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\vnpy\udt_buyer\.venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "C:\vnpy\udt_buyer\.venv\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "C:\vnpy\udt_buyer\.venv\Lib\site-packages\requests\adapters.py", line 659, in send
+    raise ConnectionError(err, request=request)
+requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))
+
+2025-12-05 11:26:31.625 | INFO | SimpleStrategy | CFFEX_Strategy: 🔍 实际监控的品种列表: ['HO', 'IO', 'MO']
+2025-12-05 11:26:31.627 | INFO | SimpleStrategy | CFFEX_Strategy: ✅ 初始化完成，共监控 688 个合约
+2025-12-05 11:26:31.628 | INFO | SimpleStrategy | CFFEX_Strategy: 行情订阅失败，找不到合约 IM2609.CFFEX
+2025-12-05 11:26:31.628 | INFO | SimpleStrategy | CFFEX_Strategy: 行情订阅失败，找不到合约 IF2609.CFFEX
+2025-12-05 11:26:31.628 | INFO | SimpleStrategy | CFFEX_Strategy: 行情订阅失败，找不到合约 IH2609.CFFEX
+2025-12-05 11:26:31.629 | INFO | SimpleStrategy | CFFEX_Strategy: 行情订阅失败，找不到合约 IM2602.CFFEX
+2025-12-05 11:26:31.631 | INFO | SimpleStrategy | CFFEX_Strategy: 行情订阅失败，找不到合约 IF2602.CFFEX
+2025-12-05 11:26:31.641 | INFO | SimpleStrategy | CFFEX_Strategy: 行情订阅失败，找不到合约 IH2602.CFFEX
+2025-12-05 11:26:31.645 | INFO | SimpleStrategy | CFFEX_Strategy 初始化完成
+2025-12-05 11:26:31.647 | INFO | SimpleStrategy | DCE_Strategy 开始执行初始化
+2025-12-05 11:26:31.648 | INFO | SimpleStrategy | DCE_Strategy: 📊 品种匹配详情: [('a', 222), ('l', 356), ('pg', 418), ('pp', 350), ('v', 410), ('jd', 352), ('eb', 390), ('eg', 470), ('b', 344), ('i', 506), ('p', 492), ('cs', 134), ('y', 244), ('lh', 216), ('m', 180), ('lg', 102), ('bz', 224)]
+2025-12-05 11:26:31.649 | INFO | SimpleStrategy | DCE_Strategy: DEBUG: 正在合并Excel参数... excel行数=59
+2025-12-05 13:09:00.818 | INFO |  | 连接CTP接口
+2025-12-05 13:09:00.818 | INFO |  | 等待CTP接口登录
+2025-12-05 13:09:01.032 | INFO | CTP | 行情服务器连接成功
+2025-12-05 13:09:01.037 | INFO | CTP | 交易服务器连接成功
+2025-12-05 13:09:01.068 | INFO | CTP | 行情服务器登录成功
+2025-12-05 13:09:01.223 | INFO | CTP | 交易服务器授权验证成功
+2025-12-05 13:09:01.255 | INFO | CTP | 交易服务器登录成功
+2025-12-05 13:09:01.489 | INFO | CTP | 结算信息确认成功
+2025-12-05 13:09:02.209 | INFO |  | 等待CTP合约信息初始化
+2025-12-05 13:09:03.235 | INFO |  | 等待CTP合约信息初始化
+2025-12-05 13:09:04.271 | INFO |  | 等待CTP合约信息初始化
+2025-12-05 13:09:05.558 | INFO |  | 等待CTP合约信息初始化
+2025-12-05 13:09:06.185 | INFO | CTP | 合约信息查询成功
+2025-12-05 13:09:06.436 | INFO |  | 主引擎创建成功
+2025-12-05 13:09:06.436 | INFO |  | 订单信息(所有账号):
+2025-12-05 13:09:06.436 | INFO |  | vt_symbol=ao2601C2750.SHFE, vt_orderid=CTP.2_2068650035_953, ordersysid=      113466, direction=Direction.LONG, offset=Offset.CLOSE, status=Status.ALLTRADED @17.0
+2025-12-05 13:09:06.437 | INFO |  | vt_symbol=MA602C2200.CZCE, vt_orderid=CTP.2_2068650035_957, ordersysid=2025120500422125, direction=Direction.LONG, offset=Offset.CLOSE, status=Status.ALLTRADED @33.0
+2025-12-05 13:09:06.437 | INFO |  | vt_symbol=SR603MSC5500.CZCE, vt_orderid=CTP.3_-2038818187_9252, ordersysid=2025120500535274, direction=Direction.LONG, offset=Offset.CLOSE, status=Status.CANCELLED @6.0
+2025-12-05 13:09:06.437 | INFO |  | vt_symbol=ag2601P6600.SHFE, vt_orderid=CTP.3_-2038818187_9255, ordersysid=     1220520, direction=Direction.LONG, offset=Offset.CLOSE, status=Status.CANCELLED @1.0
+2025-12-05 13:09:06.438 | INFO |  | vt_symbol=i2601-C-820.DCE, vt_orderid=CTP.3_-2038818187_9271, ordersysid=   100712501, direction=Direction.LONG, offset=Offset.CLOSE, status=Status.CANCELLED @1.4
+2025-12-05 13:09:06.438 | INFO |  | vt_symbol=i2601-C-820.DCE, vt_orderid=CTP.3_-2038818187_9277, ordersysid=   100717766, direction=Direction.LONG, offset=Offset.CLOSE, status=Status.ALLTRADED @1.0
+2025-12-05 13:09:06.438 | INFO |  | vt_symbol=SA605C1720.CZCE, vt_orderid=CTP.3_-2038818187_9284, ordersysid=2025120500603804, direction=Direction.SHORT, offset=Offset.CLOSE, status=Status.NOTTRADED @6.5
+2025-12-05 13:09:06.440 | INFO |  | vt_symbol=SA605C1740.CZCE, vt_orderid=CTP.3_-2038818187_92131, ordersysid=2025120501844589, direction=Direction.LONG, offset=Offset.CLOSE, status=Status.NOTTRADED @5.5
+2025-12-05 13:09:06.440 | INFO |  | vt_symbol=SA605C1740.CZCE, vt_orderid=CTP.3_-2038818187_92134, ordersysid=2025120501848256, direction=Direction.LONG, offset=Offset.CLOSE, status=Status.NOTTRADED @5.0
+2025-12-05 13:09:06.440 | INFO |  | vt_symbol=SA605C1740.CZCE, vt_orderid=CTP.3_-2038818187_92137, ordersysid=2025120501850206, direction=Direction.LONG, offset=Offset.CLOSE, status=Status.NOTTRADED @4.5
+2025-12-05 13:09:06.440 | INFO |  | vt_symbol=SR603MSC5500.CZCE, vt_orderid=CTP.3_-2038818187_92143, ordersysid=2025120501855787, direction=Direction.LONG, offset=Offset.CLOSE, status=Status.ALLTRADED @7.0
+2025-12-05 13:09:06.440 | INFO |  | vt_symbol=SA605C1600.CZCE, vt_orderid=CTP.3_-2038818187_92159, ordersysid=2025120502465106, direction=Direction.SHORT, offset=Offset.CLOSE, status=Status.ALLTRADED @9.5
+2025-12-05 13:09:06.441 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.3_-2038818187_92191, ordersysid=    10407942, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.CANCELLED @180.0
+2025-12-05 13:09:06.441 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.3_-2038818187_92194, ordersysid=    10413757, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.CANCELLED @150.0
+2025-12-05 13:09:06.441 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.3_-2038818187_92197, ordersysid=    10429773, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.CANCELLED @130.0
+2025-12-05 13:09:06.441 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.3_-2038818187_92203, ordersysid=    10455745, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.ALLTRADED @126.0
+2025-12-05 13:09:06.441 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.3_-2038818187_92206, ordersysid=    10458666, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.CANCELLED @130.0
+2025-12-05 13:09:06.442 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.3_-2038818187_92230, ordersysid=    12246214, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.ALLTRADED @128.0
+2025-12-05 13:09:06.442 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.3_-2038818187_92233, ordersysid=    12258159, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.CANCELLED @130.0
+2025-12-05 13:09:06.442 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.3_-2038818187_92236, ordersysid=    12268948, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.ALLTRADED @126.0
+2025-12-05 13:09:06.443 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.3_-2038818187_92255, ordersysid=    15249206, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.CANCELLED @126.0
+2025-12-05 13:09:06.443 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.3_-2038818187_92261, ordersysid=    15297836, direction=Direction.LONG, offset=Offset.CLOSETODAY, status=Status.CANCELLED @30.0
+2025-12-05 13:09:06.443 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.3_-2038818187_92283, ordersysid=    17369921, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.ALLTRADED @126.0
+2025-12-05 13:09:06.443 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.3_-2038818187_92286, ordersysid=    17382247, direction=Direction.LONG, offset=Offset.CLOSETODAY, status=Status.CANCELLED @50.0
+2025-12-05 13:09:06.443 | INFO |  | vt_symbol=ag2601P6600.SHFE, vt_orderid=CTP.3_-2038818187_92301, ordersysid=    18752775, direction=Direction.LONG, offset=Offset.CLOSE, status=Status.ALLTRADED @1.5
+2025-12-05 13:09:06.444 | INFO |  | vt_symbol=ag2601P6600.SHFE, vt_orderid=CTP.3_-2038818187_92313, ordersysid=    19022199, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.CANCELLED @2.5
+2025-12-05 13:09:06.444 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.3_-2038818187_92344, ordersysid=    23451881, direction=Direction.LONG, offset=Offset.CLOSETODAY, status=Status.NOTTRADED @62.0
+2025-12-05 13:09:06.444 | INFO |  | vt_symbol=jd2601-C-3250.DCE, vt_orderid=CTP.2_604787231_952, ordersysid=   106617774, direction=Direction.LONG, offset=Offset.CLOSE, status=Status.CANCELLED @9.0
+2025-12-05 13:09:06.444 | INFO |  | vt_symbol=jd2601-C-3250.DCE, vt_orderid=CTP.2_604787231_954, ordersysid=   106645308, direction=Direction.LONG, offset=Offset.CLOSE, status=Status.ALLTRADED @12.5
+2025-12-05 13:09:06.444 | INFO |  | vt_symbol=lc2601-C-98000.GFEX, vt_orderid=CTP.2_776111416_7769, ordersysid=    60332876, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.CANCELLED @20.0
+2025-12-05 13:09:06.445 | INFO |  | vt_symbol=lc2601-C-97000.GFEX, vt_orderid=CTP.2_776111416_7781, ordersysid=    60348664, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.CANCELLED @20.0
+2025-12-05 13:09:06.445 | INFO |  | vt_symbol=lc2601-C-97000.GFEX, vt_orderid=CTP.2_776111416_7784, ordersysid=    60350248, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.CANCELLED @20.0
+2025-12-05 13:09:06.445 | INFO |  | vt_symbol=lc2601-C-97000.GFEX, vt_orderid=CTP.2_776111416_77117, ordersysid=    61013520, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.CANCELLED @20.0
+2025-12-05 13:09:06.445 | INFO |  | vt_symbol=lc2601-C-97000.GFEX, vt_orderid=CTP.2_776111416_77127, ordersysid=    61026286, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.CANCELLED @20.0
+2025-12-05 13:09:06.445 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.2_776111416_77130, ordersysid=    38023431, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.CANCELLED @148.0
+2025-12-05 13:09:06.445 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.2_776111416_77133, ordersysid=    38036013, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.ALLTRADED @140.0
+2025-12-05 13:09:06.446 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.2_776111416_77139, ordersysid=    38053402, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.CANCELLED @146.0
+2025-12-05 13:09:06.446 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.2_776111416_77142, ordersysid=    38062874, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.CANCELLED @144.0
+2025-12-05 13:09:06.446 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.2_776111416_77147, ordersysid=    38078250, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.CANCELLED @142.0
+2025-12-05 13:09:06.447 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.2_776111416_77153, ordersysid=    38094805, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.CANCELLED @140.0
+2025-12-05 13:09:06.447 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.2_776111416_77159, ordersysid=    38109266, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.ALLTRADED @138.0
+2025-12-05 13:09:06.447 | INFO |  | vt_symbol=sn2601P265000.SHFE, vt_orderid=CTP.2_604787231_975, ordersysid=    38518793, direction=Direction.LONG, offset=Offset.OPEN, status=Status.CANCELLED @48.0
+2025-12-05 13:09:06.447 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.2_776111416_77193, ordersysid=    38727716, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.CANCELLED @148.0
+2025-12-05 13:09:06.447 | INFO |  | vt_symbol=ag2602C16500.SHFE, vt_orderid=CTP.2_776111416_77231, ordersysid=    41155299, direction=Direction.SHORT, offset=Offset.OPEN, status=Status.ALLTRADED @107.0
+2025-12-05 13:09:06.447 | INFO |  | vt_symbol=ag2602C16500.SHFE, vt_orderid=CTP.2_776111416_77244, ordersysid=    42260973, direction=Direction.LONG, offset=Offset.CLOSETODAY, status=Status.CANCELLED @100.0
+2025-12-05 13:09:06.448 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.2_776111416_77247, ordersysid=    42274573, direction=Direction.LONG, offset=Offset.CLOSETODAY, status=Status.NOTTRADED @80.0
+2025-12-05 13:09:06.448 | INFO |  | vt_symbol=ag2602C16500.SHFE, vt_orderid=CTP.2_776111416_77257, ordersysid=    43203336, direction=Direction.LONG, offset=Offset.CLOSETODAY, status=Status.ALLTRADED @105.0
+2025-12-05 13:09:06.448 | INFO |  | vt_symbol=ag2602C16500.SHFE, vt_orderid=CTP.2_776111416_77260, ordersysid=    43221889, direction=Direction.LONG, offset=Offset.CLOSETODAY, status=Status.NOTTRADED @104.0
+2025-12-05 13:09:06.448 | INFO |  | 成交信息(所有账号):
+2025-12-05 13:09:06.448 | INFO |  | vt_symbol=ao2601C2750.SHFE, vt_orderid=CTP.2_2068650035_953, direction=Direction.LONG, offset=Offset.CLOSEYESTERDAY @17.0
+2025-12-05 13:09:06.448 | INFO |  | vt_symbol=ao2601C2750.SHFE, vt_orderid=CTP.2_2068650035_953, direction=Direction.LONG, offset=Offset.CLOSEYESTERDAY @17.0
+2025-12-05 13:09:06.449 | INFO |  | vt_symbol=MA602C2200.CZCE, vt_orderid=CTP.2_2068650035_957, direction=Direction.LONG, offset=Offset.CLOSE @33.0
+2025-12-05 13:09:06.449 | INFO |  | vt_symbol=MA602C2200.CZCE, vt_orderid=CTP.2_2068650035_957, direction=Direction.LONG, offset=Offset.CLOSE @33.0
+2025-12-05 13:09:06.449 | INFO |  | vt_symbol=SA605C1600.CZCE, vt_orderid=CTP.3_-2038818187_92159, direction=Direction.SHORT, offset=Offset.CLOSE @9.5
+2025-12-05 13:09:06.449 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.3_-2038818187_92203, direction=Direction.SHORT, offset=Offset.OPEN @126.0
+2025-12-05 13:09:06.449 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.3_-2038818187_92236, direction=Direction.SHORT, offset=Offset.OPEN @126.0
+2025-12-05 13:09:06.449 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.3_-2038818187_92283, direction=Direction.SHORT, offset=Offset.OPEN @126.0
+2025-12-05 13:09:06.449 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.3_-2038818187_92230, direction=Direction.SHORT, offset=Offset.OPEN @128.0
+2025-12-05 13:09:06.450 | INFO |  | vt_symbol=jd2601-C-3250.DCE, vt_orderid=CTP.2_604787231_954, direction=Direction.LONG, offset=Offset.CLOSE @12.5
+2025-12-05 13:09:06.450 | INFO |  | vt_symbol=i2601-C-820.DCE, vt_orderid=CTP.3_-2038818187_9277, direction=Direction.LONG, offset=Offset.CLOSE @1.0
+2025-12-05 13:09:06.450 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.2_776111416_77133, direction=Direction.SHORT, offset=Offset.OPEN @140.0
+2025-12-05 13:09:06.450 | INFO |  | vt_symbol=sn2602P245000.SHFE, vt_orderid=CTP.2_776111416_77159, direction=Direction.SHORT, offset=Offset.OPEN @138.0
+2025-12-05 13:09:06.450 | INFO |  | vt_symbol=sn2601P265000.SHFE, vt_orderid=CTP.2_604787231_975, direction=Direction.LONG, offset=Offset.OPEN @48.0
+2025-12-05 13:09:06.450 | INFO |  | vt_symbol=sn2601P265000.SHFE, vt_orderid=CTP.2_604787231_975, direction=Direction.LONG, offset=Offset.OPEN @48.0
+2025-12-05 13:09:06.451 | INFO |  | vt_symbol=sn2601P265000.SHFE, vt_orderid=CTP.2_604787231_975, direction=Direction.LONG, offset=Offset.OPEN @48.0
+2025-12-05 13:09:06.451 | INFO |  | vt_symbol=sn2601P265000.SHFE, vt_orderid=CTP.2_604787231_975, direction=Direction.LONG, offset=Offset.OPEN @48.0
+2025-12-05 13:09:06.451 | INFO |  | vt_symbol=ag2602C16500.SHFE, vt_orderid=CTP.2_776111416_77231, direction=Direction.SHORT, offset=Offset.OPEN @107.0
+2025-12-05 13:09:06.451 | INFO |  | vt_symbol=ag2602C16500.SHFE, vt_orderid=CTP.2_776111416_77257, direction=Direction.LONG, offset=Offset.CLOSETODAY @105.0
+2025-12-05 13:09:06.452 | INFO |  | vt_symbol=SR603MSC5500.CZCE, vt_orderid=CTP.3_-2038818187_92143, direction=Direction.LONG, offset=Offset.CLOSE @7.0
+2025-12-05 13:09:06.452 | INFO |  | vt_symbol=ag2601P6600.SHFE, vt_orderid=CTP.3_-2038818187_92301, direction=Direction.LONG, offset=Offset.CLOSEYESTERDAY @1.5
+2025-12-05 13:09:06.453 | INFO |  | vt_symbol=ag2601P6600.SHFE, vt_orderid=CTP.3_-2038818187_92301, direction=Direction.LONG, offset=Offset.CLOSEYESTERDAY @1.5
+2025-12-05 13:09:06.453 | INFO |  | 持仓信息(所有账号):
+2025-12-05 13:09:06.453 | INFO |  | vt_symbol=MA602C2200.CZCE, volume=0, frozen=0, vt_positionid=CTP.MA602C2200.CZCE.空 @0
+2025-12-05 13:09:06.454 | INFO |  | vt_symbol=ag2602C16500.SHFE, volume=2, frozen=2, vt_positionid=CTP.ag2602C16500.SHFE.空 @107.0
+2025-12-05 13:09:06.454 | INFO |  | vt_symbol=sn2601P265000.SHFE, volume=7, frozen=0, vt_positionid=CTP.sn2601P265000.SHFE.多 @48.0
+2025-12-05 13:09:06.454 | INFO |  | vt_symbol=lc2601-C-97000.GFEX, volume=0, frozen=0, vt_positionid=CTP.lc2601-C-97000.GFEX.空 @0
+2025-12-05 13:09:06.454 | INFO |  | vt_symbol=lc2601-C-98000.GFEX, volume=0, frozen=0, vt_positionid=CTP.lc2601-C-98000.GFEX.空 @0
+2025-12-05 13:09:06.454 | INFO |  | vt_symbol=ag2601P6600.SHFE, volume=0, frozen=0, vt_positionid=CTP.ag2601P6600.SHFE.空 @0
+2025-12-05 13:09:06.455 | INFO |  | vt_symbol=sn2602P245000.SHFE, volume=6, frozen=6, vt_positionid=CTP.sn2602P245000.SHFE.空 @130.66666666666666
+2025-12-05 13:09:06.455 | INFO |  | vt_symbol=jd2601-C-3250.DCE, volume=0, frozen=0, vt_positionid=CTP.jd2601-C-3250.DCE.空 @0
+2025-12-05 13:09:06.455 | INFO |  | vt_symbol=i2601-C-820.DCE, volume=0, frozen=0, vt_positionid=CTP.i2601-C-820.DCE.空 @0
+2025-12-05 13:09:06.455 | INFO |  | vt_symbol=ao2601C2750.SHFE, volume=0, frozen=0, vt_positionid=CTP.ao2601C2750.SHFE.空 @0
+2025-12-05 13:09:06.455 | INFO |  | vt_symbol=SR603MSC5500.CZCE, volume=0, frozen=0, vt_positionid=CTP.SR603MSC5500.CZCE.空 @0
+2025-12-05 13:09:06.455 | INFO |  | vt_symbol=SA605C1740.CZCE, volume=235, frozen=235, vt_positionid=CTP.SA605C1740.CZCE.空 @6.0
+2025-12-05 13:09:06.456 | INFO |  | vt_symbol=SA605C1720.CZCE, volume=58, frozen=58, vt_positionid=CTP.SA605C1720.CZCE.多 @6.5
+2025-12-05 13:09:06.456 | INFO |  | vt_symbol=SA605C1680.CZCE, volume=31, frozen=0, vt_positionid=CTP.SA605C1680.CZCE.多 @7.0
+2025-12-05 13:09:06.456 | INFO |  | vt_symbol=SA605C1660.CZCE, volume=32, frozen=0, vt_positionid=CTP.SA605C1660.CZCE.多 @7.5
+2025-12-05 13:09:06.456 | INFO |  | vt_symbol=SA605C1640.CZCE, volume=10, frozen=0, vt_positionid=CTP.SA605C1640.CZCE.多 @8.0
+2025-12-05 13:09:06.457 | INFO |  | vt_symbol=SA605C1600.CZCE, volume=0, frozen=0, vt_positionid=CTP.SA605C1600.CZCE.多 @0
+2025-12-05 13:09:06.457 | INFO |  | vt_symbol=SA605C1580.CZCE, volume=20, frozen=0, vt_positionid=CTP.SA605C1580.CZCE.多 @9.0
+2025-12-05 13:09:06.457 | INFO |  | vt_symbol=SA605C1560.CZCE, volume=10, frozen=0, vt_positionid=CTP.SA605C1560.CZCE.多 @10.0
+2025-12-05 13:09:06.457 | INFO |  | 账户信息(所有):
+2025-12-05 13:09:06.457 | INFO |  | vt_accountid=CTP.89110038, balance=713354.7688388749, frozen=164.01740478000005, available=292778.85143409506
+2025-12-05 13:09:06.480 | INFO | SimpleStrategy | 尝试从 C:\vnpy\udt_buyer\udt_buyer\strategies 加载策略类
+2025-12-05 13:09:06.510 | INFO | SimpleStrategy | 组合策略引擎初始化成功
+2025-12-05 13:09:06.517 | INFO | SimpleStrategy | 已加载策略: ['BuyerStrategy']
+2025-12-05 13:09:06.518 | INFO | SimpleStrategy | CFFEX_Strategy 开始执行初始化
+2025-12-05 13:09:06.520 | INFO | SimpleStrategy | CFFEX_Strategy: 📊 品种匹配详情: [('ho', 178), ('io', 262), ('mo', 248)]
+2025-12-05 13:09:06.528 | INFO | SimpleStrategy | CFFEX_Strategy: DEBUG: 正在合并Excel参数... excel行数=59
+2025-12-05 13:09:07.530 | INFO | SimpleStrategy | CFFEX_Strategy: 🔍 实际监控的品种列表: ['HO', 'IO', 'MO']
+2025-12-05 13:09:07.532 | INFO | SimpleStrategy | CFFEX_Strategy: ✅ 初始化完成，共监控 688 个合约
+2025-12-05 13:09:07.536 | INFO | SimpleStrategy | CFFEX_Strategy: 行情订阅失败，找不到合约 IM2609.CFFEX
+2025-12-05 13:09:07.545 | INFO | SimpleStrategy | CFFEX_Strategy: 行情订阅失败，找不到合约 IF2609.CFFEX
+2025-12-05 13:09:07.548 | INFO | SimpleStrategy | CFFEX_Strategy: 行情订阅失败，找不到合约 IH2609.CFFEX
+2025-12-05 13:09:07.549 | INFO | SimpleStrategy | CFFEX_Strategy: 行情订阅失败，找不到合约 IM2602.CFFEX
+2025-12-05 13:09:07.549 | INFO | SimpleStrategy | CFFEX_Strategy: 行情订阅失败，找不到合约 IF2602.CFFEX
+2025-12-05 13:09:07.549 | INFO | SimpleStrategy | CFFEX_Strategy: 行情订阅失败，找不到合约 IH2602.CFFEX
+2025-12-05 13:09:07.549 | INFO | SimpleStrategy | CFFEX_Strategy 初始化完成
+2025-12-05 13:09:07.549 | INFO | SimpleStrategy | DCE_Strategy 开始执行初始化
+2025-12-05 13:09:07.566 | INFO | SimpleStrategy | DCE_Strategy: 📊 品种匹配详情: [('a', 222), ('l', 356), ('pg', 418), ('pp', 350), ('v', 410), ('jd', 352), ('eb', 390), ('eg', 470), ('b', 344), ('i', 506), ('p', 492), ('cs', 134), ('y', 244), ('lh', 216), ('m', 180), ('lg', 102), ('bz', 224)]
+2025-12-05 13:09:07.570 | INFO | SimpleStrategy | DCE_Strategy: DEBUG: 正在合并Excel参数... excel行数=59
+2025-12-05 13:09:10.928 | INFO | SimpleStrategy | CFFEX_Strategy: 行情数据更新 (Tick count: 706)
+2025-12-05 13:09:11.237 | INFO | SimpleStrategy | CFFEX_Strategy: 行情数据更新 (Tick count: 706)
+2025-12-05 13:09:11.237 | INFO | SimpleStrategy | DCE_Strategy: 🔍 实际监控的品种列表: ['a_o', 'l_o', 'pg_o', 'pp_o', 'v_o', 'jd_o', 'eb_o', 'eg_o', 'b_o', 'i_o', 'p_o', 'cs_o', 'y_o', 'lh_o', 'm_o', 'lg_o', 'bz_o']
+2025-12-05 13:09:11.238 | INFO | SimpleStrategy | DCE_Strategy: ✅ 初始化完成，共监控 5410 个合约
+2025-12-05 13:09:12.263 | INFO | SimpleStrategy | CFFEX_Strategy: 行情数据更新 (Tick count: 706)
+2025-12-05 13:09:13.592 | INFO | SimpleStrategy | CFFEX_Strategy: 行情数据更新 (Tick count: 706)
+2025-12-05 13:09:15.559 | INFO | SimpleStrategy | CFFEX_Strategy: 行情数据更新 (Tick count: 706)
+2025-12-05 13:09:18.512 | INFO | SimpleStrategy | CFFEX_Strategy: 行情数据更新 (Tick count: 706)
+2025-12-05 13:09:19.020 | INFO | SimpleStrategy | DCE_Strategy 初始化完成
+2025-12-05 13:09:19.020 | INFO | SimpleStrategy | CZCE_Strategy 开始执行初始化
+2025-12-05 13:09:19.033 | INFO | SimpleStrategy | CZCE_Strategy: 📊 品种匹配详情: [('ta', 244), ('sa', 400), ('fg', 410), ('cf', 158), ('sm', 220), ('rm', 326), ('oi', 164), ('sr', 176), ('ma', 324), ('ur', 212), ('sh', 218), ('cj', 256), ('sf', 216), ('zc', 200), ('pf', 134), ('px', 146), ('pk', 168), ('ap', 176)]
+2025-12-05 13:09:19.037 | INFO | SimpleStrategy | CZCE_Strategy: DEBUG: 正在合并Excel参数... excel行数=59
+2025-12-05 13:09:21.721 | INFO | SimpleStrategy | CFFEX_Strategy: 行情数据更新 (Tick count: 706)
+2025-12-05 13:09:21.721 | INFO | SimpleStrategy | CZCE_Strategy: 🔍 实际监控的品种列表: ['TA', 'SA', 'FG', 'CF', 'SM', 'RM', 'OI', 'SR', 'MA', 'UR', 'SH', 'CJ', 'SF', 'ZC', 'PF', 'PX', 'PK', 'AP']
+2025-12-05 13:09:21.721 | INFO | SimpleStrategy | CZCE_Strategy: ✅ 初始化完成，共监控 4148 个合约
+2025-12-05 13:09:25.018 | INFO | SimpleStrategy | CFFEX_Strategy: 行情数据更新 (Tick count: 706)
+2025-12-05 13:09:27.503 | INFO | SimpleStrategy | CZCE_Strategy 初始化完成
+2025-12-05 13:09:27.505 | INFO | SimpleStrategy | SHFE_Strategy 开始执行初始化
+2025-12-05 13:09:27.514 | INFO | SimpleStrategy | SHFE_Strategy: 📊 品种匹配详情: [('ru', 164), ('ao', 232), ('cu', 378), ('au', 702), ('ag', 1142), ('al', 384), ('rb', 140), ('ni', 158), ('zn', 174), ('sn', 138), ('pb', 94)]
+2025-12-05 13:09:27.518 | INFO | SimpleStrategy | SHFE_Strategy: DEBUG: 正在合并Excel参数... excel行数=59
+2025-12-05 13:09:29.240 | INFO | SimpleStrategy | CFFEX_Strategy: 行情数据更新 (Tick count: 706)
+2025-12-05 13:09:29.986 | INFO | SimpleStrategy | SHFE_Strategy: 🔍 实际监控的品种列表: ['ru_o', 'ao_o', 'cu_o', 'au_o', 'ag_o', 'al_o', 'rb_o', 'ni_o', 'zn_o', 'sn_o', 'pb_o']
+2025-12-05 13:09:29.988 | INFO | SimpleStrategy | SHFE_Strategy: ✅ 初始化完成，共监控 3706 个合约
+2025-12-05 13:09:32.030 | INFO | SimpleStrategy | CFFEX_Strategy: 行情数据更新 (Tick count: 706)
+2025-12-05 13:09:35.025 | INFO | SimpleStrategy | CFFEX_Strategy: 行情数据更新 (Tick count: 706)
+2025-12-05 13:09:35.025 | INFO | SimpleStrategy | SHFE_Strategy 初始化完成
+2025-12-05 13:09:35.025 | INFO | SimpleStrategy | CFFEX_Strategy: BuyerStrategy策略启动
+2025-12-05 13:09:35.025 | INFO | SimpleStrategy | DCE_Strategy: BuyerStrategy策略启动
+2025-12-05 13:09:35.025 | INFO | SimpleStrategy | CZCE_Strategy: BuyerStrategy策略启动
+2025-12-05 13:09:35.025 | INFO | SimpleStrategy | SHFE_Strategy: BuyerStrategy策略启动
+2025-12-05 13:09:39.033 | INFO | SimpleStrategy | CFFEX_Strategy: 行情数据更新 (Tick count: 706)
+2025-12-05 13:09:41.097 | INFO | SimpleStrategy | CFFEX_Strategy: 行情数据更新 (Tick count: 706)
+2025-12-05 13:09:42.663 | INFO | SimpleStrategy | CFFEX_Strategy: 行情数据更新 (Tick count: 706)
+2025-12-05 13:09:43.206 | INFO | SimpleStrategy | CFFEX_Strategy: 行情数据更新 (Tick count: 706)
+2025-12-05 13:09:44.275 | INFO | SimpleStrategy | CFFEX_Strategy: 行情数据更新 (Tick count: 706)
+2025-12-05 13:09:45.182 | INFO | SimpleStrategy | CFFEX_Strategy: 行情数据更新 (Tick count: 706)
+2025-12-05 13:09:46.148 | INFO | SimpleStrategy | CFFEX_Strategy: 行情数据更新 (Tick count: 706)
+2025-12-05 13:09:47.644 | INFO | SimpleStrategy | CFFEX_Strategy: 行情数据更新 (Tick count: 706)
+2025-12-05 13:09:48.620 | INFO | SimpleStrategy | CFFEX_Strategy: 行情数据更新 (Tick count: 706)
+2025-12-05 13:09:51.549 | INFO | SimpleStrategy | CFFEX_Strategy: 行情数据更新 (Tick count: 706)
+2025-12-05 13:09:55.046 | INFO | SimpleStrategy | CFFEX_Strategy: 行情数据更新 (Tick count: 706)
+2025-12-05 13:09:56.138 | INFO | SimpleStrategy | CFFEX_Strategy: 行情数据更新 (Tick count: 706)
+2025-12-05 13:09:57.607 | INFO | SimpleStrategy | CFFEX_Strategy: 行情数据更新 (Tick count: 706)
+2025-12-05 13:09:58.681 | INFO | SimpleStrategy | CFFEX_Strategy: 行情数据更新 (Tick count: 706)
+2025-12-05 13:10:00.598 | INFO | SimpleStrategy | CFFEX_Strategy: 行情数据更新 (Tick count: 706)

@@ -1,0 +1,24 @@
+{
+    "log.active": true,
+    "log.level": "DEBUG",
+    "log.console": true,
+    "log.file": true,
+
+    "email.server": "smtp.qq.com",
+    "email.port": 465,
+    "email.username": "",
+    "email.password": "",
+    "email.sender": "",
+    "email.receiver": "",
+
+    "datafeed.name": "",
+    "datafeed.username": "",
+    "datafeed.password": "",
+
+    "database.name": "mysql",
+    "database.database": "market_data",
+    "database.host": "localhost",
+    "database.port": 3306,
+    "database.user": "root",
+    "database.password": "root@123"
+}

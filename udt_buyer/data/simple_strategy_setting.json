@@ -1,0 +1,22 @@
+{
+    "CFFEX_Strategy": {
+        "class_name": "BuyerStrategy",
+        "vt_symbols": [],
+        "setting": {}
+    },
+    "DCE_Strategy": {
+        "class_name": "BuyerStrategy",
+        "vt_symbols": [],
+        "setting": {}
+    },
+    "CZCE_Strategy": {
+        "class_name": "BuyerStrategy",
+        "vt_symbols": [],
+        "setting": {}
+    },
+    "SHFE_Strategy": {
+        "class_name": "BuyerStrategy",
+        "vt_symbols": [],
+        "setting": {}
+    }
+}
